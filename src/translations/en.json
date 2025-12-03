@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "home": "Home",
+    "symptomChecker": "Symptom Checker",
+    "chatbot": "Chatbot",
+    "about": "About",
+    "support": "Support",
+    "login": "Login",
+    "signup": "Sign Up"
+  },
+  "hero": {
+    "title": "Your AI Health Companion, in Your Language",
+    "subtitle": "Instant symptom checking, medical insights, and trusted AI chat.",
+    "startChat": "Start Chat",
+    "symptomChecker": "Use Symptom Checker"
+  },
+  "quickAccess": {
+    "title": "Quick Access",
+    "email": "Email",
+    "password": "Password",
+    "login": "Login",
+    "googleLogin": "Continue with Google",
+    "newUser": "New to MediGuide?",
+    "createAccount": "Create account",
+    "badges": {
+      "verifiedData": "Verified Health Data",
+      "fastResponses": "Fast Responses",
+      "multilingualSupport": "Multilingual Support"
+    }
+  },
+  "features": {
+    "title": "Our Features",
+    "symptomChecker": {
+      "title": "AI Symptom Checker",
+      "description": "Understand your symptoms instantly with AI-powered analysis."
+    },
+    "chatbot": {
+      "title": "Multilingual Chatbot",
+      "description": "Talk in English, Hindi, Tamil, Telugu, Bengali and more."
+    },
+    "medicineInfo": {
+      "title": "Medicine Information",
+      "description": "Search medicines with side effects and usage details."
+    },
+    "secure": {
+      "title": "Secure & Private",
+      "description": "Your health data stays encrypted and confidential."
+    },
+    "available": {
+      "title": "24/7 Availability",
+      "description": "Always there for you, anytime you need guidance."
+    },
+    "summary": {
+      "title": "Doctor-Ready Summary",
+      "description": "Download or share your chat history with healthcare providers."
+    }
+  },
+  "howItWorks": {
+    "title": "How MediGuide Works",
+    "step1": "Select your language",
+    "step2": "Start chat or symptom check",
+    "step3": "Get instant guidance",
+    "step4": "Save or share results"
+  },
+  "trust": {
+    "title": "Trusted by Thousands",
+    "badges": {
+      "secureAI": "Secure AI",
+      "fast": "Fast",
+      "reliable": "Reliable",
+      "multilingual": "Multilingual"
+    }
+  },
+  "footer": {
+    "about": "About",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "support": "Support",
+    "contact": "Contact Us",
+    "copyright": "© 2025 MediGuide. All Rights Reserved."
+  }
+}
